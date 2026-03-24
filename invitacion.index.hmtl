@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Invitación Harry Styles</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #111;
+      color: #fff;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Fondo con patrón ligero */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: repeating-linear-gradient(
+        45deg,
+        transparent,
+        transparent 40px,
+        rgba(255,255,255,0.05) 40px,
+        rgba(255,255,255,0.05) 80px
+      );
+      z-index: -2;
+    }
+
+    /* Letras de canciones de Harry Styles en el fondo */
+    .lyrics-background {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      color: rgba(255, 255, 255, 0.08);
+      font-size: 24px;
+      line-height: 2;
+      padding: 50px;
+      z-index: -1;
+      display: flex;
+      flex-wrap: wrap;
+      align-content: flex-start;
+      pointer-events: none;
+    }
+
+    .lyrics-background span {
+      margin: 0 15px 15px 0;
+      white-space: nowrap;
+    }
+
+    /* Títulos y subtítulos */
+    h1, h2, h3 {
+      display: flex;
+      align-items: center;
+      margin-left: 20px;
+    }
+
+    /* Decoraciones SVG blancas y negras */
+    .decor {
+      width: 25px;
+      height: 25px;
+      margin-right: 10px;
+      fill: #fff;
+      stroke: #000;
+      stroke-width: 1.5px;
+    }
+
+    .content {
+      padding: 60px 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Fondo con letras -->
+  <div class="lyrics-background">
+    <span>Watermelon Sugar high</span>
+    <span>Lights up when you walk in</span>
+    <span>Golden in the daylight</span>
+    <span>Falling like the night</span>
+    <span>Sign of the times</span>
+    <span>Adore you forever</span>
+    <span>Sweet creature</span>
+    <span>Canyon moonlight</span>
+    <span>Cherry kissed lips</span>
+    <span>Late night talking</span>
+    <span>Fine line dancing</span>
+    <span>Carolina summer</span>
+    <span>To be so lonely</span>
+    <span>She</span>
+    <span>Sunflower, sunflower</span>
+    <span>Boyfriends and breakups</span>
+    <span>Kiwi adventures</span>
+    <span>Medicine healing</span>
+    <span>Golden leaves</span>
+    <span>Music in my soul</span>
+    <span>Ever since New York</span>
+    <span>Only angel</span>
+    <span>Lights up</span>
+    <span>Matilda dreams</span>
+    <span>Canyon moon</span>
+    <span>Adore you</span>
+    <span>Fine line</span>
+    <span>Cherry</span>
+    <span>Watermelon sugar</span>
+    <span>Boyfriends</span>
+    <span>Late night talking</span>
+    <span>Carolina</span>
+    <span>Sunflower</span>
+    <span>Kiwi</span>
+    <span>Medicine</span>
+    <span>Golden</span>
+    <span>Ever since New York</span>
+    <span>Only angel</span>
+    <span>Matilda</span>
+    <span>She</span>
+    <span>Canyon</span>
+  </div>
+
+  <div class="content">
+    <h1>
+      <svg class="decor" viewBox="0 0 64 64">
+        <circle cx="32" cy="32" r="30"/>
+        <line x1="32" y1="2" x2="32" y2="62"/>
+        <line x1="2" y1="32" x2="62" y2="32"/>
+        <line x1="10" y1="10" x2="54" y2="54"/>
+        <line x1="10" y1="54" x2="54" y2="10"/>
+      </svg>
+      Fiesta Harry Styles
+    </h1>
+
+    <h2>
+      <svg class="decor" viewBox="0 0 64 64">
+        <path d="M32 2 L52 22 L12 22 Z"/>
+        <rect x="12" y="22" width="40" height="10"/>
+      </svg>
+      Detalles del Evento
+    </h2>
+
+    <h3>
+      <svg class="decor" viewBox="0 0 64 64">
+        <rect x="20" y="30" width="24" height="18"/>
+        <rect x="24" y="24" width="16" height="6"/>
+        <circle cx="32" cy="22" r="3"/>
+      </svg>
+      Fecha y Hora
+    </h3>
+
+    <p>¡Estás invitado a una noche llena de música y diversión al estilo de Harry Styles!</p>
+  </div>
+
+</body>
+</html>
